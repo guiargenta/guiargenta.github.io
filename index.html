@@ -211,7 +211,7 @@
     </div>
     <nav class="sections" aria-label="Seções">
       <a href="#no-ar">No ar</a>
-      <a href="#tcc">Projeto de TCC</a>
+      <a href="#academia">Do TCC ao produto</a>
       <a href="#em-desenvolvimento">Em desenvolvimento</a>
     </nav>
   </div>
@@ -235,15 +235,18 @@
           <li>Bolões com vagas limitadas ou abertos, escolha de cota e limite de cotas por pessoa</li>
           <li>QR Code PIX gerado no próprio sistema, envio de comprovante e conferência pelos moderadores</li>
           <li>Concurso, prêmio estimado e resultados buscados na API pública da Caixa, com conferência automática dos acertos</li>
-          <li>Rateio do prêmio por cota, histórico de cada participante, ranking e conquistas</li>
-          <li>Notificações push (PWA), revelação do sorteio ao vivo e link com prévia para o WhatsApp</li>
+          <li>Rateio do prêmio por cota, inclusive em bolão comprado na lotérica, com as combinações premiadas contadas como a Caixa</li>
+          <li>Caixa de cada participante: prêmios guardados, saque por PIX e cotas pagas com o saldo; estorno de cota com devolução</li>
+          <li>Histórico de cada participante, ranking e conquistas</li>
+          <li>Notificações push (PWA), revelação do sorteio ao vivo e arte do resultado para compartilhar no WhatsApp</li>
           <li>Login com Google, perfis de acesso e auditoria de todas as alterações</li>
+          <li>Backup criptografado no Backblaze B2 com teste de restauração, aviso ao administrador quando algo falha e deploy com volta de versão em segundos</li>
         </ul>
         <h4>Tecnologias</h4>
         <ul class="tags">
           <li>Java 25</li><li>Spring Boot 4</li><li>Spring Security</li><li>PostgreSQL 18</li><li>Flyway</li><li>Hibernate Envers</li>
           <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>TanStack Query</li>
-          <li>Docker</li><li>Caddy</li><li>Oracle Cloud</li>
+          <li>Docker</li><li>Caddy</li><li>Oracle Cloud</li><li>Backblaze B2</li><li>GitHub Actions</li>
         </ul>
         <a class="btn" href="https://bolaoloterias.duckdns.org/" target="_blank" rel="noopener">Acessar
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
@@ -253,7 +256,7 @@
         <span class="badge live">No ar</span>
         <h3>ViewVerde</h3>
         <p class="summary">Portal público de dados ambientais de Esteio/RS, feito na Residência em TIC 55 (Unisinos/BRISA) para a Secretaria de Meio Ambiente.</p>
-        <p class="meta">Trabalho em equipe com daily, sprints, Jira, Confluence e banca avaliadora.</p>
+        <p class="meta"><strong>Atuei no back-end.</strong> Trabalho em equipe com daily, sprints, Jira, Confluence e banca avaliadora.</p>
         <h4>Funcionalidades</h4>
         <ul class="features">
           <li>Portal aberto ao cidadão, sem login, com dashboards de qualidade da água, qualidade do ar, arborização urbana e bem-estar animal</li>
@@ -304,7 +307,8 @@
           <li>Estoque por cor e tamanho, com foto da peça, baixa na venda e devolução no cancelamento</li>
           <li>Fechamento do mês com gráfico, lucro, clientes que mais compraram, taxas da maquininha e acompanhamento do limite anual do MEI</li>
           <li>Funciona sem internet (PWA): vendas e recebimentos ficam numa fila no celular e são enviados sem duplicar quando a conexão volta</li>
-          <li>Acesso da dona e da ajudante, histórico de quem alterou o quê e backup diário do banco</li>
+          <li>Cheques dados às fábricas: cadastro das fábricas e controle do que falta compensar</li>
+          <li>Perfis de dona, gerente, ajudante e financeiro, cada um com o seu acesso; histórico de quem alterou o quê e backup diário do banco</li>
         </ul>
         <h4>Tecnologias</h4>
         <ul class="tags">
@@ -320,22 +324,29 @@
   </section>
 
   <!-- ================= TCC ================= -->
-  <section id="tcc">
-    <h2>Projeto de TCC</h2>
-    <p class="lead">Projeto concluído, desenvolvido como Trabalho de Conclusão de Curso.</p>
+  <section id="academia">
+    <h2>Do TCC ao produto</h2>
+    <p class="lead">TCC entregue em novembro de 2026; agora o sistema está sendo completado para ser comercializado.</p>
     <div class="grid">
       <article class="card wide">
-        <span class="badge tcc">TCC · concluído</span>
+        <span class="badge tcc">TCC entregue · em evolução</span>
         <h3>Gestão Academia</h3>
         <p class="summary">Sistema web de gestão para academias de pequeno porte, com previsão do risco de abandono dos alunos.</p>
+        <p class="meta"><strong>Avaliado com profissionais da área</strong> em sessões de usabilidade: nota SUS 97,5 e 100% das tarefas concluídas.</p>
         <h4>Funcionalidades</h4>
         <ul class="features">
           <li>Planos, matrículas (renovação, cancelamento e desconto com motivo) e cobranças, com lista de inadimplentes e cobrança pelo WhatsApp</li>
           <li>Check-in feito pelo aluno ou pela recepção, bloqueado para matrícula vencida ou pagamento em atraso</li>
-          <li>Avaliação física: IMC, relação cintura-quadril e % de gordura por dobras cutâneas (Jackson &amp; Pollock), com gráfico de evolução</li>
-          <li>Anamnese com questionário PAR-Q e consentimento conforme a LGPD</li>
+          <li>Avaliação física: IMC, relação cintura-quadril e % de gordura por dobras cutâneas (Jackson &amp; Pollock), com gráfico de evolução e fotos do aluno para comparar antes e depois</li>
+          <li>Anamnese com questionário PAR-Q, perfil de treino e hábitos, e consentimento conforme a LGPD</li>
           <li>Risco de abandono calculado por regras ponderadas (tempo sem treinar, queda de frequência, medidas e inadimplência), com os motivos de cada aluno</li>
           <li>Painel do instrutor com indicadores e vencimentos; área do aluno com check-in pelo celular, plano, pagamentos e evolução</li>
+        </ul>
+        <h4>Novo desde a entrega</h4>
+        <ul class="features">
+          <li>Catálogo de exercícios com foto do aparelho, filtrado por grupo muscular</li>
+          <li>Fichas de treino montadas pelo instrutor com o perfil do aluno à vista, e "meu treino" para o aluno acompanhar</li>
+          <li>Perfis de acesso da equipe: cada perfil define o que a pessoa vê e faz, com menu e telas ajustados às permissões</li>
         </ul>
         <h4>Tecnologias</h4>
         <ul class="tags">
@@ -356,10 +367,20 @@
       <article class="card wide">
         <span class="badge dev">Em desenvolvimento</span>
         <h3>InvestSmart</h3>
-        <p class="summary">Painel para investidores acompanharem ações do Brasil e dos EUA e ETFs, avaliando cada ativo por estratégias de investidores clássicos (Graham, Lynch, Buffett, Greenblatt, Bazin) e gerando alertas quando um ativo se destaca.</p>
+        <p class="summary">Painel para investidores acompanharem ações do Brasil e dos EUA e ETFs, avaliando cada ativo por estratégias de investidores clássicos (Graham, Lynch, Buffett, Greenblatt, Bazin) e avisando quando um ativo se destaca.</p>
+        <h4>O que já existe</h4>
+        <ul class="features">
+          <li>Coleta de cotações da B3 e da Nasdaq, e de balanços da CVM e da SEC, com ajuste por eventos corporativos</li>
+          <li>Indicadores fundamentalistas calculados dia a dia, só com o que era conhecido em cada data</li>
+          <li>Motor de análise com as estratégias clássicas e uma de qualidade de ETF, com dados do relatório aos cotistas na SEC</li>
+          <li>Alertas por regras sobre a análise, enviados pelo RabbitMQ e mostrados em tempo real</li>
+          <li>Interface web com oportunidades, página de cada ativo, alertas e regras</li>
+        </ul>
         <h4>Tecnologias</h4>
         <ul class="tags">
-          <li>Java 25</li><li>Spring Boot 4</li><li>Spring Modulith</li><li>PostgreSQL 17</li><li>Redis</li><li>RabbitMQ</li><li>Keycloak</li><li>Resilience4j</li><li>Docker</li><li>Testcontainers</li>
+          <li>Java 25</li><li>Spring Boot 4</li><li>Spring Modulith</li><li>PostgreSQL 17</li><li>Redis</li><li>RabbitMQ</li><li>Keycloak</li><li>Resilience4j</li>
+          <li>React</li><li>TypeScript</li>
+          <li>Docker</li><li>Testcontainers</li>
         </ul>
       </article>
     </div>

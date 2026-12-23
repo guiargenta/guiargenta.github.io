@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guilherme Argenta · Desenvolvedor</title>
-<meta name="description" content="Portfólio de Guilherme Argenta, desenvolvedor: sistemas no ar, projeto de TCC e projetos em desenvolvimento.">
+<meta name="description" content="Portfólio de Guilherme Argenta, desenvolvedor: sistemas no ar e projetos em desenvolvimento.">
 <style>
   :root {
     --bg: #faf8f6;
@@ -19,8 +19,6 @@
     --tag-bg: #f5efea;
     --live: #1f9d63;
     --live-soft: #e5f2ec;
-    --tcc: #3b6fd1;
-    --tcc-soft: #e7eefb;
     --dev: #6d4fc2;
     --dev-soft: #efeafb;
     --radius: 14px;
@@ -39,8 +37,6 @@
       --tag-bg: #2a221e;
       --live: #4cc093;
       --live-soft: #1d332a;
-      --tcc: #7fa6ef;
-      --tcc-soft: #1f2a3f;
       --dev: #a993f0;
       --dev-soft: #2a2340;
     }
@@ -58,8 +54,6 @@
     --tag-bg: #2a221e;
     --live: #4cc093;
     --live-soft: #1d332a;
-    --tcc: #7fa6ef;
-    --tcc-soft: #1f2a3f;
     --dev: #a993f0;
     --dev-soft: #2a2340;
   }
@@ -151,7 +145,6 @@
   }
   .badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
   .badge.live { color: var(--live); background: var(--live-soft); }
-  .badge.tcc { color: var(--tcc); background: var(--tcc-soft); }
   .badge.dev { color: var(--dev); background: var(--dev-soft); }
 
   .card h4 {
@@ -211,7 +204,6 @@
     </div>
     <nav class="sections" aria-label="Seções">
       <a href="#no-ar">No ar</a>
-      <a href="#academia">Do TCC ao produto</a>
       <a href="#em-desenvolvimento">Em desenvolvimento</a>
     </nav>
   </div>
@@ -222,8 +214,35 @@
   <!-- ================= NO AR ================= -->
   <section id="no-ar">
     <h2>No ar</h2>
-    <p class="lead">Sistemas publicados e em uso.</p>
+    <p class="lead">Sistemas publicados, com link para acessar.</p>
     <div class="grid">
+
+      <article class="card wide" id="academia">
+        <span class="badge live">No ar</span>
+        <h3>GymFiel</h3>
+        <p class="summary">Sistema de gestão para academias de pequeno porte e personal trainers, que avisa quais alunos estão se afastando antes de cancelarem.</p>
+        <p class="meta"><strong>Do TCC ao produto:</strong> nasceu como o meu TCC (Gestão Academia), entregue em novembro de 2026 e avaliado com profissionais da área: nota SUS 97,5 e 100% das tarefas concluídas. Está no ar com site próprio e teste grátis de 14 dias.</p>
+        <h4>Funcionalidades</h4>
+        <ul class="features">
+          <li>Risco de abandono de 0 a 100, com os motivos de cada aluno e a mensagem pronta para chamar no WhatsApp</li>
+          <li>Duas edições: academia, com check-in e equipe, e personal trainer, com agenda e mensalidade pelos dias de treino e valor da aula</li>
+          <li>Planos, matrículas e cobranças, com desconto justificado, vencimentos e lista de inadimplentes</li>
+          <li>Agenda com horários fixos que viram sessões, sem conflito de horário, e pedidos do aluno para remarcar ou cancelar</li>
+          <li>Fichas de treino com foto do aparelho, anamnese com PAR-Q e avaliação física com gráfico de evolução e fotos de antes e depois</li>
+          <li>Área do aluno no celular: treino, agenda, pagamentos, check-in, conquistas, ranking opcional e avatar</li>
+          <li>Vários clientes no mesmo sistema, com os dados de cada conta isolados, login por e-mail ou CPF e perfis de acesso montados pelo dono</li>
+          <li>Importação de alunos por planilha, área para gerenciar contas e assinaturas e mais de mil testes automatizados</li>
+        </ul>
+        <h4>Tecnologias</h4>
+        <ul class="tags">
+          <li>Java 25</li><li>Spring Boot 4</li><li>Spring Security (JWT)</li><li>Spring Data JPA</li><li>Flyway</li><li>MapStruct</li><li>PostgreSQL 18</li><li>OpenAPI/Swagger</li>
+          <li>JUnit 5</li><li>Mockito</li><li>Testcontainers</li>
+          <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Mantine</li><li>Recharts</li>
+          <li>Docker</li><li>Caddy</li><li>Oracle Cloud</li><li>GitHub Actions</li>
+        </ul>
+        <a class="btn" href="https://gymfiel.com.br/" target="_blank" rel="noopener">Acessar
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </article>
 
       <article class="card">
         <span class="badge live">No ar</span>
@@ -320,42 +339,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       </article>
 
-    </div>
-  </section>
-
-  <!-- ================= TCC ================= -->
-  <section id="academia">
-    <h2>Do TCC ao produto</h2>
-    <p class="lead">TCC entregue em novembro de 2026; agora o sistema está sendo completado para ser comercializado.</p>
-    <div class="grid">
-      <article class="card wide">
-        <span class="badge tcc">TCC entregue · em evolução</span>
-        <h3>Gestão Academia</h3>
-        <p class="summary">Sistema web de gestão para academias de pequeno porte, com previsão do risco de abandono dos alunos.</p>
-        <p class="meta"><strong>Avaliado com profissionais da área</strong> em sessões de usabilidade: nota SUS 97,5 e 100% das tarefas concluídas.</p>
-        <h4>Funcionalidades</h4>
-        <ul class="features">
-          <li>Planos, matrículas (renovação, cancelamento e desconto com motivo) e cobranças, com lista de inadimplentes e cobrança pelo WhatsApp</li>
-          <li>Check-in feito pelo aluno ou pela recepção, bloqueado para matrícula vencida ou pagamento em atraso</li>
-          <li>Avaliação física: IMC, relação cintura-quadril e % de gordura por dobras cutâneas (Jackson &amp; Pollock), com gráfico de evolução e fotos do aluno para comparar antes e depois</li>
-          <li>Anamnese com questionário PAR-Q, perfil de treino e hábitos, e consentimento conforme a LGPD</li>
-          <li>Risco de abandono calculado por regras ponderadas (tempo sem treinar, queda de frequência, medidas e inadimplência), com os motivos de cada aluno</li>
-          <li>Painel do instrutor com indicadores e vencimentos; área do aluno com check-in pelo celular, plano, pagamentos e evolução</li>
-        </ul>
-        <h4>Novo desde a entrega</h4>
-        <ul class="features">
-          <li>Catálogo de exercícios com foto do aparelho, filtrado por grupo muscular</li>
-          <li>Fichas de treino montadas pelo instrutor com o perfil do aluno à vista, e "meu treino" para o aluno acompanhar</li>
-          <li>Perfis de acesso da equipe: cada perfil define o que a pessoa vê e faz, com menu e telas ajustados às permissões</li>
-        </ul>
-        <h4>Tecnologias</h4>
-        <ul class="tags">
-          <li>Java 25</li><li>Spring Boot 4</li><li>Spring Security (JWT)</li><li>Spring Data JPA</li><li>Flyway</li><li>MapStruct</li><li>PostgreSQL 18</li><li>OpenAPI/Swagger</li>
-          <li>JUnit 5</li><li>Mockito</li>
-          <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Mantine</li><li>Recharts</li>
-          <li>Docker</li><li>GitHub Actions</li>
-        </ul>
-      </article>
     </div>
   </section>
 
